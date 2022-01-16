@@ -1,5 +1,3 @@
-# Creatin themes
-
 **For *installing* themes, check out [Installing Themes]("/Installing Themes.md")**
 
 These themes are creating through html & css. This is build through a component based system, so if you want to majorly change the way that this outputs, you can change the 'building blocks' (or components)

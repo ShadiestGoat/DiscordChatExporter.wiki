@@ -1,5 +1,3 @@
-# Installing Themes
-
 **For *creating* themes, check out [Creating Themes]("/Creating Themes.md")**
 
 This applies only to exporting HTML, as all other types don't have as many visual aspects. 
