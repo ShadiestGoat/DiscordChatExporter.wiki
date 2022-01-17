@@ -10,7 +10,7 @@ Note, you **do not** need golang installed to make these run ^^
 
 Before building this project, you need to have GoLang installed! This project is un-tested on versions earlier than `1.17.X`. 
 
-1. Download this repo (git clone git@github.com:ShadiestGoat/DiscordChatExporter.git, or "Download ZIP")
+1. Download this repo (git clone https://github.com/ShadiestGoat/DiscordChatExporter.git, or "Download ZIP")
 
 2. open terminal & cd into the folder with `go.mod`
 
