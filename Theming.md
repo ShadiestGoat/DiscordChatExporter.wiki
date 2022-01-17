@@ -1,8 +1,12 @@
-**For *installing* themes, check out [Installing Themes]("/Installing Themes.md")**
+This applies only to exporting HTML, as all other types don't have as many visual aspects. 
+
+# Installing 
+
+Installing the HTML themes is quite simple. Simply download the theme, move the theme into the `/themes/` folder, such that it looks like this `/themes/Theme Name/`. Then, in your .env file, set the theme name (`EXPORT_HTML_THEME`) to be the name of the folder. There is no need to build this code again, simply re-run the binary, it should export with the new theme :)
+
+# Developing your own
 
 These themes are creating through html & css. This is build through a component based system, so if you want to majorly change the way that this outputs, you can change the 'building blocks' (or components)
-
-## Making Themes
 
 To start off, you have to create a new theme. Simply create a folder under the `themes` directory from the index. The name of the folder is the name of the theme. 
 
