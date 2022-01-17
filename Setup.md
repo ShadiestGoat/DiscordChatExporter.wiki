@@ -32,5 +32,5 @@ Before building this project, you need to have GoLang installed! This project is
     5. In the filter/search bar, type token
     6. If nothing shows up, in the top left of the dev tools area, click the mobile icon (it looks like 2 rectangles)
     7. Bam thats your token
-2. Edit the .env file in accordance w/ [the config docs](Config.md)
+2. Edit the .env file in accordance w/ [the config docs](Configuration)
 3. Run the binary you got from [the installation step](#Installing) :)
