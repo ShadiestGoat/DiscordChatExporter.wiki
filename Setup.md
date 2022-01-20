@@ -14,13 +14,14 @@ Before building this project, you need to have GoLang installed! This project is
 
 2. open terminal & cd into the folder with `go.mod`
 
-2. `go get`
+3. Install dependencies: `go get github.com/ShadiestGoat/DiscordChatExporter`
 
-3. `go build`
+4. Build:
+    - Only for your os: `go build`
+    - Another os: `GOOS=targetOS go build` ((All `targetOS` values)[https://gist.github.com/lizkes/975ab2d1b5f9d5fdee5d3fa665bcfde6])
+    - All OSes `sh build.sh`
 
-- If you are building for another OS, search, use `GOOS=targetOS` (eg. windows, darwin (which is mac), linux, etc...)
-
-4. The newly created binary should be named `DiscordChatExporter`
+5. The newly created binary should be named `DiscordChatExporter`
 
 # Setup/Usage guide
 
@@ -31,6 +32,6 @@ Before building this project, you need to have GoLang installed! This project is
     4. Unfold the "Local Storage" in the sidebar, and select the discord.com item
     5. In the filter/search bar, type token
     6. If nothing shows up, in the top left of the dev tools area, click the mobile icon (it looks like 2 rectangles)
-    7. Bam thats your token
+    7. Bam thats your token (without quotes)
 2. Edit the .env file in accordance w/ [the config docs](Configuration)
 3. Run the binary you got from [the installation step](#Installing) :)
